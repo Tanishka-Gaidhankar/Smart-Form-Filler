@@ -1,0 +1,228 @@
+{
+  "timestamp": "2025-09-24T11:50:45.360Z",
+  "summary": {
+    "overallAccuracy": 52,
+    "totalTests": 25,
+    "totalPassed": 13,
+    "totalFailed": 12
+  },
+  "categoryBreakdown": {
+    "countryTests": {
+      "total": 3,
+      "passed": 3,
+      "failed": 0,
+      "passRate": 100
+    },
+    "stateTests": {
+      "total": 2,
+      "passed": 2,
+      "failed": 0,
+      "passRate": 100
+    },
+    "educationTests": {
+      "total": 2,
+      "passed": 2,
+      "failed": 0,
+      "passRate": 100
+    },
+    "employmentTests": {
+      "total": 2,
+      "passed": 1,
+      "failed": 1,
+      "passRate": 50
+    },
+    "genderTests": {
+      "total": 2,
+      "passed": 2,
+      "failed": 0,
+      "passRate": 100
+    },
+    "ageTests": {
+      "total": 2,
+      "passed": 0,
+      "failed": 2,
+      "passRate": 0
+    },
+    "languageTests": {
+      "total": 2,
+      "passed": 1,
+      "failed": 1,
+      "passRate": 50
+    },
+    "incomeTests": {
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "passRate": 0
+    },
+    "booleanTests": {
+      "total": 2,
+      "passed": 0,
+      "failed": 2,
+      "passRate": 0
+    },
+    "contextualTests": {
+      "total": 2,
+      "passed": 0,
+      "failed": 2,
+      "passRate": 0
+    }
+  },
+  "failedTests": [
+    {
+      "name": "Industry Selection - Technology",
+      "category": "employmentTests",
+      "expected": {
+        "text": "Technology",
+        "confidence": 0.8
+      },
+      "actual": {
+        "option": null,
+        "confidence": 0,
+        "reasoning": "No suitable matches found"
+      }
+    },
+    {
+      "name": "Age Range - Specific Age",
+      "category": "ageTests",
+      "expected": {
+        "text": "25-34",
+        "confidence": 0.9
+      },
+      "actual": {
+        "option": null,
+        "confidence": 0,
+        "reasoning": "No suitable matches found"
+      }
+    },
+    {
+      "name": "Age Range - Birth Year",
+      "category": "ageTests",
+      "expected": {
+        "text": "Millennial (born 1981-1996)",
+        "confidence": 0.8
+      },
+      "actual": {
+        "option": null,
+        "confidence": 0,
+        "reasoning": "No suitable matches found"
+      }
+    },
+    {
+      "name": "Language Selection - Multiple Languages",
+      "category": "languageTests",
+      "expected": [
+        {
+          "text": "English",
+          "confidence": 0.9
+        },
+        {
+          "text": "French",
+          "confidence": 0.9
+        },
+        {
+          "text": "German",
+          "confidence": 0.9
+        }
+      ],
+      "actual": {
+        "option": null,
+        "confidence": 0,
+        "reasoning": "No suitable matches found"
+      }
+    },
+    {
+      "name": "Income Range - Specific Amount",
+      "category": "incomeTests",
+      "expected": {
+        "text": "$75,000 - $99,999",
+        "confidence": 0.9
+      },
+      "actual": {
+        "option": {
+          "text": "Under $25,000",
+          "value": "u25k"
+        },
+        "confidence": 1,
+        "reasoning": "Semantic match: Option \"Under $25,000\" has 100% similarity with profile"
+      }
+    },
+    {
+      "name": "Yes/No Question - Newsletter",
+      "category": "booleanTests",
+      "expected": {
+        "text": "Yes",
+        "confidence": 0.8
+      },
+      "actual": {
+        "option": null,
+        "confidence": 0,
+        "reasoning": "No suitable matches found"
+      }
+    },
+    {
+      "name": "Agreement Checkbox",
+      "category": "booleanTests",
+      "expected": {
+        "checked": true,
+        "confidence": 0.9
+      },
+      "actual": {
+        "option": null,
+        "confidence": 0,
+        "reasoning": "No suitable matches found"
+      }
+    },
+    {
+      "name": "Job Application - Experience Level",
+      "category": "contextualTests",
+      "expected": {
+        "text": "Senior Level (6-10 years)",
+        "confidence": 0.9
+      },
+      "actual": {
+        "option": null,
+        "confidence": 0,
+        "reasoning": "No suitable matches found"
+      }
+    },
+    {
+      "name": "E-commerce - Shipping Preference",
+      "category": "contextualTests",
+      "expected": {
+        "text": "Express (2-3 days)",
+        "confidence": 0.7
+      },
+      "actual": {
+        "option": null,
+        "confidence": 0,
+        "reasoning": "No suitable matches found"
+      }
+    }
+  ],
+  "performance": {
+    "averageTime": 10,
+    "navigationAccuracy": 0
+  },
+  "recommendations": {
+    "priority": "CRITICAL",
+    "immediateActions": [
+      "Review failed test cases",
+      "Enhance semantic matching algorithms",
+      "Implement category-specific handlers",
+      "Add more comprehensive test coverage"
+    ],
+    "technicalImprovements": [
+      "Implement fuzzy string matching",
+      "Add contextual form analysis",
+      "Integrate ML-based pattern recognition",
+      "Add user feedback mechanisms"
+    ],
+    "dataImprovements": [
+      "Expand training dataset",
+      "Add more edge case examples",
+      "Include diverse form formats",
+      "Add real-world test scenarios"
+    ]
+  }
+}
